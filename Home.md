@@ -1,7 +1,10 @@
 Welcome.
 
-This repository is a placeholder for an ambitious projet that aims at monitoring an aiport operational effectiveness.
+Airport Opera is a project that aims at reporting
+an airport operational effectiveness by looking
+at vehicle movements on the ground of the aiport.
 
-Monitoring is mainly based on sophisticated geofencing and careful timing of vehicle movements.
+Monitoring is based on sophisticated geofencing and careful timing of vehicle movements.
 
-(to be transfered from internal wiki.)
+As a first development to help design monitoring algorithm,
+the [emitpy](https://github.com/devleaks/emitpy) ADS-B message/track generator is developed.
